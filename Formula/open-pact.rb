@@ -10,13 +10,13 @@ class OpenPact < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/gaboe/open-pact/releases/download/v0.10.2/open-pact-client-aarch64-apple-darwin"
-      sha256 "b6a96c7a561e792685378a46958c911ecd17a3f64f3b8d6535ccef0350637ae4"
+      url "https://github.com/gaboe/open-pact/releases/download/v0.11.0/open-pact-client-aarch64-apple-darwin"
+      sha256 "7f0e4ff6e50ce5bfc1c6e0aef0f27e0017e7518219c2655c83b5286c859f8884"
     end
 
     on_intel do
-      url "https://github.com/gaboe/open-pact/releases/download/v0.10.2/open-pact-client-x86_64-apple-darwin"
-      sha256 "2a7af2e0b41caa624dfe95420446e40cb80658dc3613c2f9b0099426219076ef"
+      url "https://github.com/gaboe/open-pact/releases/download/v0.11.0/open-pact-client-x86_64-apple-darwin"
+      sha256 "1abafbdb33e5d28af580d0a3e16978ef5c918c4819966d12f33244ae9edded0d"
     end
   end
 
@@ -30,6 +30,6 @@ class OpenPact < Formula
   end
 
   test do
-    assert_match "open-pact-client 0.10.2", shell_output("#{bin}/open-pact-client --version")
+    assert_match "open-pact-client 0.11.0", shell_output("#{bin}/open-pact-client --version")
   end
 end
