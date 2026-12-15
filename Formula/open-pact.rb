@@ -6,8 +6,8 @@ class OpenPact < Formula
   desc "Verifiable security checks for personally owned devices"
   homepage "https://github.com/gaboe/open-pact"
   license "MIT"
-  url "https://github.com/gaboe/open-pact/releases/download/v0.13.0/open-pact-client-aarch64-apple-darwin"
-  sha256 "7f5f2bab369475ec61e10d2533b5fd88fe79d902cc3c53eeeb6a760b572d620e"
+  url "https://github.com/gaboe/open-pact/releases/download/v0.14.0/open-pact-client-aarch64-apple-darwin"
+  sha256 "ba779dc9f1a26d469d985db3151f1d13b76316055658be0751c1a77043688d35"
   depends_on :macos
   depends_on arch: :arm64
 
@@ -17,6 +17,6 @@ class OpenPact < Formula
   end
 
   test do
-    assert_match "open-pact-client 0.13.0", shell_output("#{bin}/open-pact-client --version")
+    assert_match "open-pact-client 0.14.0", shell_output("#{bin}/open-pact-client --version")
   end
 end
